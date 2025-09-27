@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gestor de Tareas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Gestor de Tareas</h1>
+
+  <div class="task-form">
+    <input type="text" id="taskName" placeholder="Nombre de la tarea" required />
+    <input type="date" id="taskDate" required />
+    <button onclick="addTask()">Agregar Tarea</button>
+  </div>
+
+  <div class="task-list" id="taskList"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
